@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050811" />
+  <meta name="description" content="QuantPulse ($QPULSE) — AI intelligence and quantum-resistance initiative on Solana." />
+  <title>QuantPulse ($QPULSE) — Quantum-Aware AI on Solana</title>
+  <style>
+    :root {
+      --bg:#050811; --bg-elev:#0c1324; --card:rgba(16,24,45,.88);
+      --text:#f1f5ff; --muted:#9eb0d1; --accent:#38bdf8;
+      --accent2:#818cf8; --green:#34d399; --border:rgba(148,163,184,.18);
+      --glow:0 20px 60px rgba(56,189,248,.14);
+    }
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    body{background:radial-gradient(circle at 15% 0%,rgba(56,189,248,.18),transparent 42%),radial-gradient(circle at 85% 10%,rgba(129,140,248,.16),transparent 45%),var(--bg);color:var(--text);min-height:100vh;line-height:1.6}
+    header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(5,8,17,.88);border-bottom:1px solid var(--border)}
+    .nav{max-width:960px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;font-size:16px}
+    .brand-dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 0 14px var(--accent)}
+    .nav-links{display:flex;gap:18px;flex-wrap:wrap}
+    .nav-links a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:600}
+    .nav-links a:hover{color:var(--text)}
+    .wrap{max-width:960px;margin:auto;padding:36px 20px 64px}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(19,31,58,.94),rgba(11,18,34,.97));border:1px solid var(--border);border-radius:24px;padding:48px 26px;text-align:center;box-shadow:var(--glow);margin-bottom:24px}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(56,189,248,.12);border-radius:50%;pointer-events:none}
+    .hero:before{width:260px;height:260px;top:-180px;left:-100px}.hero:after{width:330px;height:330px;right:-210px;bottom:-240px}
+    .logo-ring{position:relative;width:96px;height:96px;margin:0 auto 18px;border-radius:24px;padding:2px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center}
+    .logo-inner{width:100%;height:100%;border-radius:22px;background:#070d1b;overflow:hidden;display:flex;align-items:center;justify-content:center}
+    .logo-inner img{width:100%;height:100%;object-fit:cover}
+    .logo-fallback{font-size:38px;font-weight:900;color:var(--accent);letter-spacing:-3px}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.3);color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.05em;margin-bottom:16px}
+    h1{font-size:clamp(32px,6vw,48px);line-height:1.12;font-weight:850;margin-bottom:12px}
+    h1 span{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .sub{max-width:640px;margin:0 auto 26px;color:var(--muted);font-size:16px}
+    .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+    .btn{text-decoration:none;padding:13px 22px;border-radius:14px;font-weight:700;font-size:14px;border:1px solid var(--border);color:var(--text);background:rgba(255,255,255,.04);transition:transform .15s ease,border-color .15s ease}
+    .btn:hover{transform:translateY(-2px);border-color:rgba(56,189,248,.5)}
+    .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#050811;border:none}
+    .section{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px;margin-bottom:20px}
+    .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+    .sec-title{font-size:18px;font-weight:800}.sec-sub{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+    .ca-box{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--bg-elev);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+    .ca-text{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+    .copy-btn{padding:9px 14px;border-radius:10px;border:none;background:rgba(56,189,248,.16);color:var(--accent);font-weight:700;font-size:13px;cursor:pointer}
+    .copy-btn:hover{background:rgba(56,189,248,.28)}
+    .chart-frame{position:relative;width:100%;height:520px;overflow:hidden;border:1px solid var(--border);border-radius:14px;background:#070d1b}
+    .chart-frame iframe{display:block;width:100%;height:100%;border:0}
+    .chart-note{font-size:12px;color:var(--muted);margin-top:12px}
+    .listings{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+    .cex-card{background:var(--bg-elev);border:1px solid var(--border);border-radius:16px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .cex-name{font-size:16px;font-weight:800}.cex-note{font-size:12px;color:var(--muted);margin-top:2px}
+    .soon-tag{font-size:11px;font-weight:800;padding:5px 11px;border-radius:999px;background:rgba(52,211,153,.14);color:var(--green);border:1px solid rgba(52,211,153,.35);text-transform:uppercase;white-space:nowrap}
+    .roadmap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+    .phase{background:var(--bg-elev);border:1px solid var(--border);border-top:3px solid var(--accent);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+    .phase-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+    .phase-title{font-size:15px;font-weight:800}.phase-tag{font-size:10px;font-weight:800;padding:3px 9px;border-radius:999px;background:rgba(129,140,248,.16);color:#c7d2fe;text-transform:uppercase}
+    .phase ul{padding-left:18px;color:var(--muted);font-size:13.5px}.phase li{margin-bottom:6px}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .info-card{background:var(--bg-elev);border:1px solid var(--border);border-radius:16px;padding:18px}
+    .info-card h3{font-size:15px;margin-bottom:6px}.info-card p{font-size:13.5px;color:var(--muted)}
+    footer{text-align:center;color:var(--muted);font-size:12.5px;padding:20px 0 36px;border-top:1px solid var(--border);margin-top:28px}
+    @media(max-width:640px){.chart-frame{height:460px}.nav{align-items:flex-start;flex-direction:column}.nav-links{gap:12px}.wrap{padding:22px 14px 48px}.hero{padding:38px 18px}.section{padding:19px}.ca-box{align-items:flex-start}.copy-btn{width:100%}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand"><span class="brand-dot"></span><span>QuantPulse ($QPULSE)</span></div>
+      <div class="nav-links">
+        <a href="#ca">Contract</a><a href="#chart">Live Chart</a><a href="#community">Telegram</a><a href="#listings">Listings</a><a href="#roadmap">Roadmap</a><a href="#tokenomics">Overview</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="logo-ring"><div class="logo-inner"><img src="logo.png" alt="QuantPulse Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="logo-fallback" style="display:none">QP</span></div></div>
+      <div class="badge">SOLANA • AI INFRASTRUCTURE • QUANTUM-RESISTANT</div>
+      <h1>QuantPulse <span>($QPULSE)</span></h1>
+      <p class="sub">Autonomous AI intelligence on Solana built for high-speed on-chain execution, real-time signal analytics, and post-quantum cryptographic resilience.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://pump.fun" target="_blank" rel="noopener noreferrer">Launching Soon on Pump.fun</a>
+        <a class="btn" href="https://x.com/quantPulse123" target="_blank" rel="noopener noreferrer">Official Updates on X</a>
+        <a class="btn" href="https://t.me/QPULSEcoin" target="_blank" rel="noopener noreferrer">Join Telegram Community</a>
+      </div>
+    </section>
+    <section class="section" id="ca">
+      <div class="sec-head"><h2 class="sec-title">Contract Address</h2><span class="sec-sub">Solana SPL</span></div>
+      <div class="ca-box"><div class="ca-text" id="caValue">HxXeXqbnGeX5M8tvgvNjDPbXpAL5gWHMbLJYpqgSpump</div><button class="copy-btn" onclick="copyCA()">Copy CA</button></div>
+    </section>
+    <section class="section" id="chart">
+      <div class="sec-head"><h2 class="sec-title">QPULSE Live Chart</h2><span class="sec-sub">DexScreener • Solana</span></div>
+      <div class="chart-frame">
+        <iframe title="QPULSE live market chart" src="https://dexscreener.com/solana/HxXeXqbnGeX5M8tvgvNjDPbXpAL5gWHMbLJYpqgSpump?embed=1&amp;theme=dark&amp;trades=0&amp;info=0" loading="lazy" allow="clipboard-write"></iframe>
+      </div>
+      <p class="chart-note">Live chart data appears when DexScreener indexes an active QPULSE liquidity pool. If the chart is unavailable, use the button below to open the token market page directly.</p>
+      <div class="btns" style="margin-top:14px"><a class="btn primary" href="https://dexscreener.com/solana/HxXeXqbnGeX5M8tvgvNjDPbXpAL5gWHMbLJYpqgSpump" target="_blank" rel="noopener noreferrer">Open QPULSE on DexScreener</a></div>
+    </section>
+    <section class="section" id="community">
+      <div class="sec-head"><h2 class="sec-title">Official Community</h2><span class="sec-sub">Join QuantPulse</span></div>
+      <div class="btns"><a class="btn primary" href="https://t.me/QPULSEcoin" target="_blank" rel="noopener noreferrer">Join Official Telegram</a></div>
+    </section>
+    <section class="section" id="listings">
+      <div class="sec-head"><h2 class="sec-title">Exchange Listings</h2><span class="sec-sub">Target Venues</span></div>
+      <div class="listings">
+        <div class="cex-card"><div><div class="cex-name">Gate.io</div><div class="cex-note">Target exchange — not confirmed</div></div><span class="soon-tag">Planned</span></div>
+        <div class="cex-card"><div><div class="cex-name">LBank</div><div class="cex-note">Target exchange — not confirmed</div></div><span class="soon-tag">Planned</span></div>
+      </div>
+    </section>
+    <section class="section" id="roadmap">
+      <div class="sec-head"><h2 class="sec-title">Roadmap &amp; Quantum Resistance</h2><span class="sec-sub">4-Phase Execution</span></div>
+      <div class="roadmap-grid">
+        <div class="phase"><div class="phase-top"><span class="phase-title">Phase 1: Foundation &amp; Quantum Shield</span><span class="phase-tag">In Progress</span></div><ul><li>Official web portal &amp; X channel deployment</li><li>Token genesis launch on Pump.fun</li><li>Research post-quantum cryptography architecture</li><li>Key-hygiene &amp; multi-sig operational standards</li></ul></div>
+        <div class="phase"><div class="phase-top"><span class="phase-title">Phase 2: Liquidity &amp; Signal Engine</span><span class="phase-tag">Next</span></div><ul><li>Raydium DEX liquidity migration, subject to launch progress</li><li>DEX Screener &amp; market telemetry integration</li><li>Prototype AI market-pulse signal tools</li></ul></div>
+        <div class="phase"><div class="phase-top"><span class="phase-title">Phase 3: CEX Expansion</span><span class="phase-tag">Planned</span></div><ul><li>Explore Gate.io &amp; LBank listing requirements</li><li>CoinGecko &amp; CoinMarketCap application milestones</li><li>Explore AI &amp; Web3 protocol integrations</li></ul></div>
+        <div class="phase"><div class="phase-top"><span class="phase-title">Phase 4: Quantum-Safe Ecosystem</span><span class="phase-tag">Vision</span></div><ul><li>AI sentiment telemetry dashboard beta</li><li>Post-quantum migration readiness blueprint</li><li>Research next-generation Solana infrastructure</li></ul></div>
+      </div>
+    </section>
+    <section class="section" id="tokenomics">
+      <div class="sec-head"><h2 class="sec-title">Project Overview</h2><span class="sec-sub">Fundamentals</span></div>
+      <div class="grid-3">
+        <div class="info-card"><h3>Fixed Supply</h3><p>1,000,000,000 tokens — planned supply. Confirm final mint settings and on-chain data after launch.</p></div>
+        <div class="info-card"><h3>AI Infrastructure</h3><p>Project direction focused on autonomous signal analytics, data feeds, and high-speed execution.</p></div>
+        <div class="info-card"><h3>Quantum Security</h3><p>Research-led post-quantum cryptography awareness. No quantum-resistant implementation is claimed as deployed today.</p></div>
+      </div>
+    </section>
+    <footer>QuantPulse ($QPULSE) • Solana AI &amp; Quantum-Resistance Initiative</footer>
+  </main>
+  <script>
+    async function copyCA() {
+      const text = document.getElementById('caValue').innerText.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        alert('Copied: ' + text);
+      } catch (e) {
+        alert('Clipboard access unavailable. Please copy the contract text manually.');
+      }
+    }
+  </script>
+</body>
+</html>
